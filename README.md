@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0973-k-closest-points-to-origin) |
 ## Merge Sort
 |  |
@@ -476,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Tree
 |  |
@@ -530,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Trie
 |  |
@@ -672,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Graph Coloring
 |  |
@@ -723,5 +727,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/_KEERTHANAKANNAN_?theme=light&font=Shrikhand)
