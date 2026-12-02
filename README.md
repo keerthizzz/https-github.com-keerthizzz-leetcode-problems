@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0164-maximum-gap) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0179-largest-number](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0179-largest-number) |
+| [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0238-product-of-array-except-self) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0867-transpose-matrix) |
 | [0980-unique-paths-iii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0980-unique-paths-iii) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Tree
@@ -524,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
@@ -715,5 +719,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0686-repeated-string-match](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0686-repeated-string-match) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/_KEERTHANAKANNAN_?theme=light&font=Shrikhand)
