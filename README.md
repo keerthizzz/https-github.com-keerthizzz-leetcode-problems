@@ -493,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Tree
 |  |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Trie
 |  |
@@ -693,10 +695,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Graph Coloring
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1042-flower-planting-with-no-adjacent) |
 ## Tournament Sort
 |  |
@@ -744,6 +748,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 ## Shortest Path
 |  |
 | ------- |
@@ -752,5 +757,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/_KEERTHANAKANNAN_?theme=light&font=Shrikhand)
