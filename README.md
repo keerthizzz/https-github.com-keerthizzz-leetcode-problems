@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0152-maximum-product-subarray) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0073-set-matrix-zeroes) |
 | [0138-copy-list-with-random-pointer](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0146-lru-cache) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
 | [0179-largest-number](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0179-largest-number) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0198-house-robber) |
@@ -571,11 +575,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0140-word-break-ii) |
 | [0509-fibonacci-number](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0509-fibonacci-number) |
 ## Prefix Sum
@@ -787,5 +793,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0084-largest-rectangle-in-histogram) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
 ![LeetCode Stats](https://leetcard.jacoblin.cool/_KEERTHANAKANNAN_?theme=light&font=Shrikhand)
