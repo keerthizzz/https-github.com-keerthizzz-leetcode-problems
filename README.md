@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1408-string-matching-in-an-array) |
 | [1668-maximum-repeating-substring](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1668-maximum-repeating-substring) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2288-apply-discount-to-prices](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/2288-apply-discount-to-prices) |
 ## Dynamic Programming
 |  |
 | ------- |
