@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0349-intersection-of-two-arrays) |
+| [0407-trapping-rain-water-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0407-trapping-rain-water-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0493-reverse-pairs](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0496-next-greater-element-i) |
@@ -316,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0023-merge-k-sorted-lists) |
 | [0295-find-median-from-data-stream](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0347-top-k-frequent-elements) |
+| [0407-trapping-rain-water-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0407-trapping-rain-water-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0407-trapping-rain-water-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0733-flood-fill) |
 | [0867-transpose-matrix](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0867-transpose-matrix) |
 | [0980-unique-paths-iii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0980-unique-paths-iii) |
@@ -567,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0200-number-of-islands) |
 | [0279-perfect-squares](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0279-perfect-squares) |
 | [0404-sum-of-left-leaves](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0404-sum-of-left-leaves) |
+| [0407-trapping-rain-water-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0407-trapping-rain-water-ii) |
 | [0733-flood-fill](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0785-is-graph-bipartite) |
