@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0420-strong-password-checker) |
 | [0424-longest-repeating-character-replacement](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
 | [0541-reverse-string-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0541-reverse-string-ii) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0506-relative-ranks) |
 | [0743-network-delay-time](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0743-network-delay-time) |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0316-remove-duplicate-letters) |
 | [0324-wiggle-sort-ii](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0324-wiggle-sort-ii) |
+| [0420-strong-password-checker](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0420-strong-password-checker) |
 | [0781-rabbits-in-forest](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0781-rabbits-in-forest) |
 | [0969-pancake-sorting](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0969-pancake-sorting) |
 ## Math
