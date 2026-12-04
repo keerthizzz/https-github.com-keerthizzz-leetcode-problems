@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0645-set-mismatch) |
+| [0682-baseball-game](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0733-flood-fill) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0316-remove-duplicate-letters](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0739-daily-temperatures) |
 ## Binary Search
 |  |
@@ -458,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0068-text-justification) |
 | [0412-fizz-buzz](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/1929-concatenation-of-array) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/keerthizzz/https-github.com-keerthizzz-leetcode-problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
